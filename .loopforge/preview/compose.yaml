@@ -1,0 +1,9 @@
+x-loopforge-preview:
+  service: web
+  port: 8080
+services:
+  web:
+    build:
+      context: ../..
+      dockerfile: .loopforge/preview/Dockerfile
+    expose: ["8080"]
